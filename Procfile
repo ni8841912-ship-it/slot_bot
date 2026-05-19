@@ -1,0 +1,1 @@
+worker: python slot_bot.py
